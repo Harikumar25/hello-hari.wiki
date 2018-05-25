@@ -1,3 +1,4 @@
+```
 ## SCRIPTING ##
 #!/bin/bash
 if [ -f "$1" ]
@@ -44,4 +45,4 @@ echoFunction() {
 echoFunction;
 
 echo $?
-
+```
