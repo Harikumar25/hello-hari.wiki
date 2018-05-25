@@ -1,3 +1,4 @@
+```
 ## ENV VARIABLES ##
 LD_LIBRARY_PATH      # LD_LIBRARY_PATH is an environment variable you set to give the run-time shared library loader (ld.so)
                      # an extra set of directories to look for when searching for shared libraries.
@@ -9,3 +10,4 @@ PATH                 # Contains a colon-separated list of directories in which y
 ***
 
 ***
+```
