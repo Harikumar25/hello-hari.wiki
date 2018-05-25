@@ -1,3 +1,4 @@
+```
 ## # # **System Administration Commands**
 ## COMMANDS ##
 which ls                                     # Locate a command directory
@@ -353,3 +354,5 @@ gpg --list-keys                              # List all keys from the public key
 gpg --encrypt --recipient user file1.txt     # Encrypt data
 la -la text1.txt.gpg
 gpg --decrypt file1.txt.gpg > file1.txt      # Decrypt data
+
+```
